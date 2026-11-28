@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog | Pizzeria Ristorante IN&OUT Senigallia</title>
+<meta name="description" content="Il blog di IN&OUT Senigallia: ricette, curiosità sulla pizza, eventi e novità del ristorante. Storie di cucina italiana dal 2001.">
+<link rel="canonical" href="https://www.TUODOMINIO.it/blog.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website"><meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Blog IN&OUT Senigallia – Storie di cucina italiana">
+<meta property="og:description" content="Ricette, curiosità e novità dalla pizzeria ristorante IN&OUT di Senigallia.">
+<meta property="og:url" content="https://www.TUODOMINIO.it/blog.html">
+<meta property="og:image" content="https://www.TUODOMINIO.it/pizza.jpeg">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d0b09;--surface:#171412;--card:#1f1b17;--text:#f5f1e8;--muted:#b0a89d;--accent:#d4a373;--accent-strong:#e6b17e;--gold:#c9a962;--whatsapp:#25D366;--deliveroo:#00ccbc;--shadow:0 12px 40px rgba(0,0,0,.5);--radius:16px;--transition:all .35s cubic-bezier(.25,.46,.45,.94)}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Poppins',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden}
+h1,h2,h3,h4{font-family:'Playfair Display',serif;font-weight:700;line-height:1.2}
+.container{max-width:1200px;margin:0 auto;padding:0 24px}.section{padding:100px 0}
+.section-title{text-align:center;margin-bottom:60px}.section-title h2{font-size:3rem;color:var(--gold);margin-bottom:12px}.section-title p{font-size:1.1rem;color:var(--muted);max-width:600px;margin:0 auto}
+.btn{display:inline-block;background:var(--accent);color:#1a1410;padding:16px 40px;border-radius:50px;text-decoration:none;font-weight:600;letter-spacing:.5px;transition:var(--transition);border:none;cursor:pointer;font-size:1rem;box-shadow:0 10px 30px rgba(212,163,115,.25)}
+.btn:hover{background:var(--accent-strong);transform:translateY(-4px)}
+.btn-outline{background:transparent;border:2px solid var(--accent);color:var(--accent);box-shadow:none}.btn-outline:hover{background:var(--accent);color:#1a1410}
+#page-loader{position:fixed;inset:0;background:var(--bg);z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:opacity .5s,visibility .5s}
+#page-loader.hidden{opacity:0;visibility:hidden;pointer-events:none}
+.loader-logo{font-family:'Playfair Display',serif;font-size:3.5rem;font-weight:700;color:var(--gold);margin-bottom:1rem}
+.loader-spinner{width:55px;height:55px;border:4px solid var(--surface);border-top-color:var(--accent);border-radius:50%;animation:spin .9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+header{position:fixed;top:0;width:100%;z-index:1000;background:rgba(13,11,9,.85);backdrop-filter:blur(18px);transition:var(--transition)}
+header.scrolled{background:rgba(13,11,9,.97);box-shadow:0 8px 30px rgba(0,0,0,.5)}
+.header-inner{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo-wrapper{display:flex;align-items:center;text-decoration:none;gap:10px}
+.logo-icon{width:46px;height:46px;background:var(--accent);border-radius:12px;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-weight:700;font-size:1.6rem;color:#1a1410}
+.logo-text{font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:700;color:var(--gold);letter-spacing:-.5px}.logo-text span{color:var(--accent)}
+nav ul{display:flex;list-style:none;gap:2rem}
+nav a{color:var(--text);text-decoration:none;font-weight:500;position:relative;padding:6px 0;transition:color .3s;font-size:1.05rem}
+nav a::after{content:'';position:absolute;bottom:0;left:0;width:0;height:2px;background:var(--accent);transition:width .3s}
+nav a:hover,nav a.active{color:var(--accent-strong)}nav a:hover::after,nav a.active::after{width:100%}
+.menu-toggle{display:none;background:none;border:none;font-size:2rem;color:var(--text);cursor:pointer}
+.mobile-nav{position:fixed;top:0;right:-100%;width:80%;height:100vh;background:var(--surface);z-index:1001;flex-direction:column;padding:2rem;box-shadow:-5px 0 25px rgba(0,0,0,.5);transition:right .4s;display:flex}
+.mobile-nav.active{right:0}.mobile-nav ul{list-style:none;margin-top:3rem}.mobile-nav li{margin-bottom:1.8rem}
+.mobile-nav a{color:var(--text);text-decoration:none;font-size:1.3rem;font-weight:500}
+.close-menu{background:none;border:none;font-size:2rem;align-self:flex-end;cursor:pointer;color:var(--text)}
+/* HERO BLOG */
+.blog-hero{padding:180px 0 70px;background:linear-gradient(rgba(13,11,9,.75),rgba(13,11,9,.85)),url('pizza.jpeg') center/cover no-repeat;text-align:center}
+.blog-hero h1{font-size:4rem;color:#fff;margin-bottom:15px}
+.blog-hero h1 span{color:var(--gold)}
+.blog-hero p{font-size:1.3rem;color:var(--muted);max-width:650px;margin:0 auto}
+/* FILTRI E RICERCA */
+.blog-tools{display:flex;flex-wrap:wrap;gap:15px;justify-content:space-between;align-items:center;margin-bottom:50px}
+.filters{display:flex;flex-wrap:wrap;gap:10px}
+.filter-btn{background:var(--card);color:var(--muted);border:1px solid rgba(255,255,255,.08);padding:10px 22px;border-radius:50px;cursor:pointer;font-family:'Poppins',sans-serif;font-size:.95rem;font-weight:500;transition:var(--transition)}
+.filter-btn:hover{color:var(--accent-strong);border-color:var(--accent)}
+.filter-btn.active{background:var(--accent);color:#1a1410;border-color:var(--accent);font-weight:600}
+.search-box{position:relative;min-width:260px}
+.search-box input{width:100%;background:var(--card);border:1px solid rgba(255,255,255,.08);color:var(--text);padding:12px 45px 12px 18px;border-radius:50px;font-family:'Poppins',sans-serif;font-size:.95rem;outline:none;transition:var(--transition)}
+.search-box input:focus{border-color:var(--accent)}
+.search-box i{position:absolute;right:18px;top:50%;transform:translateY(-50%);color:var(--muted)}
+/* GRIGLIA ARTICOLI */
+.blog-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:30px}
+.post-card{background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid rgba(255,255,255,.06);box-shadow:var(--shadow);transition:var(--transition);display:flex;flex-direction:column}
+.post-card:hover{transform:translateY(-8px);border-color:var(--accent)}
+.post-image{position:relative;overflow:hidden}
+.post-image img{width:100%;height:220px;object-fit:cover;display:block;transition:transform .5s}
+.post-card:hover .post-image img{transform:scale(1.06)}
+.post-category{position:absolute;top:15px;left:15px;background:var(--accent);color:#1a1410;padding:6px 16px;border-radius:30px;font-size:.8rem;font-weight:600;text-transform:uppercase;letter-spacing:.5px}
+.post-body{padding:28px;flex:1;display:flex;flex-direction:column}
+.post-meta{display:flex;gap:18px;font-size:.85rem;color:var(--muted);margin-bottom:14px;flex-wrap:wrap}
+.post-meta i{color:var(--accent);margin-right:5px}
+.post-body h3{font-size:1.5rem;color:var(--text);margin-bottom:12px;transition:color .3s}
+.post-card:hover .post-body h3{color:var(--gold)}
+.post-body p{color:var(--muted);font-size:.98rem;flex:1;margin-bottom:20px}
+.read-more{color:var(--accent);text-decoration:none;font-weight:600;display:inline-flex;align-items:center;gap:8px;transition:gap .3s}
+.read-more:hover{gap:14px;color:var(--accent-strong)}
+.no-results{display:none;text-align:center;padding:60px 20px;color:var(--muted)}
+.no-results i{font-size:3rem;color:var(--accent);margin-bottom:15px;display:block}
+/* NEWSLETTER */
+.newsletter{background:var(--surface);text-align:center}
+.newsletter h2{font-size:2.8rem;color:var(--gold);margin-bottom:12px}
+.newsletter p{color:var(--muted);max-width:550px;margin:0 auto 35px}
+.newsletter-form{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;max-width:520px;margin:0 auto}
+.newsletter-form input{flex:1;min-width:220px;background:var(--card);border:1px solid rgba(255,255,255,.1);color:var(--text);padding:15px 22px;border-radius:50px;font-family:'Poppins',sans-serif;font-size:1rem;outline:none;transition:var(--transition)}
+.newsletter-form input:focus{border-color:var(--accent)}
+footer{background:#0a0806;color:#ddd;padding:70px 0 25px;border-top:1px solid rgba(255,255,255,.05)}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:40px;margin-bottom:40px}
+.footer-logo{font-family:'Playfair Display',serif;font-size:2rem;color:var(--gold)}
+.footer-links{list-style:none}.footer-links li{margin-bottom:10px}.footer-links a{color:#ccc;text-decoration:none}.footer-links a:hover{color:var(--accent-strong)}
+.social-icons{display:flex;gap:15px;margin-top:20px}
+.social-icons a{width:42px;height:42px;background:rgba(255,255,255,.08);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;transition:var(--transition);text-decoration:none}
+.social-icons a:hover{background:var(--accent);color:#1a1410;transform:translateY(-3px)}
+.copyright{border-top:1px solid rgba(255,255,255,.1);padding-top:20px;text-align:center;font-size:.9rem;opacity:.7}
+.whatsapp-float{position:fixed;bottom:30px;left:30px;width:60px;height:60px;background:var(--whatsapp);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.8rem;box-shadow:0 6px 20px rgba(37,211,102,.4);z-index:99;transition:transform .3s}.whatsapp-float:hover{transform:scale(1.1)}
+.back-to-top{position:fixed;bottom:30px;right:30px;width:50px;height:50px;background:var(--accent);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#1a1410;opacity:0;visibility:hidden;transition:var(--transition);z-index:99}
+.back-to-top.active{opacity:1;visibility:visible}
+@keyframes fadeUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:768px){.desktop-nav{display:none}.menu-toggle{display:block}.blog-hero h1{font-size:2.6rem}.blog-hero p{font-size:1.1rem}.section-title h2{font-size:2.2rem}.blog-grid{grid-template-columns:1fr}.logo-text{font-size:1.4rem}.logo-icon{width:40px;height:40px;font-size:1.3rem}.blog-tools{flex-direction:column;align-items:stretch}.search-box{min-width:100%}}
+</style>
+</head>
+<body>
+<div id="page-loader"><div class="loader-logo">IN&amp;OUT</div><div class="loader-spinner"></div><p style="margin-top:1rem;color:var(--accent)">Caricamento...</p></div>
+<header><div class="container header-inner">
+<a href="index.html" class="logo-wrapper"><div class="logo-icon">I&amp;O</div><span class="logo-text">IN&amp;OUT <span>Senigallia</span></span></a>
+<nav class="desktop-nav"><ul><li><a href="index.html">Home</a></li><li><a href="menu.html">Menù</a></li><li><a href="index.html#gallery">Offerte</a></li><li><a href="blog.html" class="active">Blog</a></li><li><a href="index.html#reservation">Prenota</a></li><li><a href="index.html#contact">Contatti</a></li></ul></nav>
+<button class="menu-toggle" id="menuToggle" aria-label="Apri menu"><i class="fas fa-bars"></i></button></div></header>
+<div class="mobile-nav" id="mobileNav"><button class="close-menu" id="closeMenu" aria-label="Chiudi menu"><i class="fas fa-times"></i></button>
+<ul><li><a href="index.html">Home</a></li><li><a href="menu.html">Menù</a></li><li><a href="index.html#gallery">Offerte</a></li><li><a href="blog.html">Blog</a></li><li><a href="index.html#reservation">Prenota</a></li><li><a href="index.html#contact">Contatti</a></li><li><a href="https://deliveroo.it/it/menu/ancona/senigallia/in-out?utm_campaign=organic&utm_medium=referrer&utm_source=menu_share" target="_blank" rel="noopener">Ordina su Deliveroo</a></li></ul></div>
+
+<!-- HERO -->
+<section class="blog-hero">
+  <div class="container">
+    <h1>Il Nostro <span>Blog</span></h1>
+    <p>Storie, ricette e curiosità dalla cucina di IN&amp;OUT Senigallia. Dal 2001, la passione per il buon cibo.</p>
+  </div>
+</section>
+
+<!-- ARTICOLI -->
+<section class="section">
+  <div class="container">
+    <div class="blog-tools">
+      <div class="filters">
+        <button class="filter-btn active" data-category="all">Tutti</button>
+        <button class="filter-btn" data-category="ricette">Ricette</button>
+        <button class="filter-btn" data-category="curiosita">Curiosità</button>
+        <button class="filter-btn" data-category="eventi">Eventi</button>
+        <button class="filter-btn" data-category="novita">Novità</button>
+      </div>
+      <div class="search-box">
+        <input type="text" id="blogSearch" placeholder="Cerca un articolo..." aria-label="Cerca articoli">
+        <i class="fas fa-search"></i>
+      </div>
+    </div>
+
+    <div class="blog-grid" id="blogGrid">
+
+      <article class="post-card" data-category="ricette" data-title="La vera pizza margherita">
+        <div class="post-image">
+          <img loading="lazy" src="pizza.jpeg" alt="Pizza Margherita IN&OUT Senigallia">
+          <span class="post-category">Ricette</span>
+        </div>
+        <div class="post-body">
+          <div class="post-meta"><span><i class="far fa-calendar"></i>15 Mar 2026</span><span><i class="far fa-clock"></i>5 min</span></div>
+          <h3>La vera pizza margherita: storia e segreti</h3>
+          <p>Dalla regina Margherita ai giorni nostri: scopri la storia e i segreti dell'impasto perfetto che rende unica la nostra pizza.</p>
+          <a href="#" class="read-more">Leggi tutto <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <article class="post-card" data-category="curiosita" data-title="Perché la pizza è rotonda">
+        <div class="post-image">
+          <img loading="lazy" src="entree.jpg" alt="Antipasti italiani">
+          <span class="post-category">Curiosità</span>
+        </div>
+        <div class="post-body">
+          <div class="post-meta"><span><i class="far fa-calendar"></i>8 Mar 2026</span><span><i class="far fa-clock"></i>4 min</span></div>
+          <h3>5 curiosità sulla cucina italiana che non conoscevi</h3>
+          <p>Dalla pizza al caffè, tante storie sorprendenti che raccontano perché la cucina italiana è amata in tutto il mondo.</p>
+          <a href="#" class="read-more">Leggi tutto <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <article class="post-card" data-category="eventi" data-title="Serata speciale Senigallia">
+        <div class="post-image">
+          <img loading="lazy" src="menu_inout.jpeg" alt="Menù IN&OUT Senigallia">
+          <span class="post-category">Eventi</span>
+        </div>
+        <div class="post-body">
+          <div class="post-meta"><span><i class="far fa-calendar"></i>1 Mar 2026</span><span><i class="far fa-clock"></i>3 min</span></div>
+          <h3>Serata speciale: menu degustazione sulla costa</h3>
+          <p>Una serata dedicata ai sapori del mare Adriatico con un menù degustazione esclusivo e vista sul porto di Senigallia.</p>
+          <a href="#" class="read-more">Leggi tutto <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <article class="post-card" data-category="novita" data-title="Nuovo menù 2026">
+        <div class="post-image">
+          <img loading="lazy" src="menu2026.jpeg" alt="Menù 2026 IN&OUT">
+          <span class="post-category">Novità</span>
+        </div>
+        <div class="post-body">
+          <div class="post-meta"><span><i class="far fa-calendar"></i>20 Feb 2026</span><span><i class="far fa-clock"></i>2 min</span></div>
+          <h3>Il nuovo menù 2026 è arrivato!</h3>
+          <p>Nuovi piatti, ingredienti di stagione e tante sorprese: scopri tutte le novità del nostro menù per il nuovo anno.</p>
+          <a href="#" class="read-more">Leggi tutto <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <article class="post-card" data-category="ricette" data-title="Come fare i tagliolini">
+        <div class="post-image">
+          <img loading="lazy" src="sabato.jpg" alt="Piatto del giorno IN&OUT">
+          <span class="post-category">Ricette</span>
+        </div>
+        <div class="post-body">
+          <div class="post-meta"><span><i class="far fa-calendar"></i>12 Feb 2026</span><span><i class="far fa-clock"></i>6 min</span></div>
+          <h3>Tagliolini fatti in casa: la nostra ricetta</h3>
+          <p>Pochi ingredienti, tanta passione: ecco come prepariamo la pasta fresca ogni giorno nella nostra cucina.</p>
+          <a href="#" class="read-more">Leggi tutto <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <article class="post-card" data-category="curiosita" data-title="La mozzarella di bufala">
+        <div class="post-image">
+          <img loading="lazy" src="delivro_sconto.jpeg" alt="Consegna a domicilio IN&OUT">
+          <span class="post-category">Curiosità</span>
+        </div>
+        <div class="post-body">
+          <div class="post-meta"><span><i class="far fa-calendar"></i>3 Feb 2026</span><span><i class="far fa-clock"></i>4 min</span></div>
+          <h3>Mozzarella di bufala: tutto quello che c'è da sapere</h3>
+          <p>Storia, tradizione e caratteristiche del prodotto simbolo della cucina campana, protagonista delle nostre pizze.</p>
+          <a href="#" class="read-more">Leggi tutto <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="no-results" id="noResults">
+      <i class="fas fa-search"></i>
+      <p>Nessun articolo trovato. Prova con un'altra ricerca.</p>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="section newsletter">
+  <div class="container">
+    <h2>Resta Aggiornato</h2>
+    <p>Iscriviti alla newsletter per ricevere ricette, offerte esclusive e tutte le novità di IN&amp;OUT Senigallia.</p>
+    <form class="newsletter-form" onsubmit="event.preventDefault();this.reset();alert('Grazie per l\'iscrizione!');">
+      <input type="email" placeholder="La tua email" required aria-label="La tua email">
+      <button type="submit" class="btn">Iscriviti</button>
+    </form>
+  </div>
+</section>
+
+<footer><div class="container"><div class="footer-grid">
+<div><div class="footer-logo">IN&amp;OUT <span style="color:var(--accent)">Senigallia</span></div><p style="margin-top:10px">Pizzeria Ristorante – dal 2001 la vera cucina italiana nel cuore di Senigallia.</p><div class="social-icons"><a href="#" aria-label="Facebook" onclick="return false"><i class="fab fa-facebook-f"></i></a><a href="#" aria-label="Instagram" onclick="return false"><i class="fab fa-instagram"></i></a></div></div>
+<div><h3 style="color:var(--accent);margin-bottom:15px">Link Rapidi</h3><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="menu.html">Menù</a></li><li><a href="blog.html">Blog</a></li><li><a href="index.html#gallery">Offerte</a></li><li><a href="index.html#reservation">Prenotazione</a></li><li><a href="index.html#contact">Contatti</a></li></ul></div>
+<div><h3 style="color:var(--accent);margin-bottom:15px">Contatti</h3><p><i class="fas fa-map-marker-alt"></i> Via Istria, 1, Senigallia</p><p><i class="fas fa-phone"></i> <a href="tel:+390717931259" style="color:#ddd;text-decoration:none">+39 071 793 1259</a></p><p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/393713813563" target="_blank" rel="noopener" style="color:#ddd;text-decoration:none">+39 371 381 3563</a></p></div>
+</div>
+<div class="copyright"><p>© 2026 Ristorante IN&amp;OUT Senigallia – P.IVA 02067180428</p></div></div></footer>
+<a href="https://wa.me/393713813563?text=Ciao%21%20Vorrei%20prenotare%20un%20tavolo" target="_blank" rel="noopener" class="whatsapp-float" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+<a href="#" class="back-to-top" id="backToTop" aria-label="Torna su"><i class="fas fa-chevron-up"></i></a>
+
+<script>
+window.addEventListener('load',()=>{const l=document.getElementById('page-loader');l.classList.add('hidden');setTimeout(()=>{l.style.display='none'},600)});
+window.addEventListener('scroll',()=>{document.querySelector('header').classList.toggle('scrolled',scrollY>50);document.getElementById('backToTop').classList.toggle('active',scrollY>600)});
+const mn=document.getElementById('mobileNav');
+document.getElementById('menuToggle').onclick=()=>mn.classList.add('active');
+document.getElementById('closeMenu').onclick=()=>mn.classList.remove('active');
+mn.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>mn.classList.remove('active')));
+document.getElementById('backToTop').addEventListener('click',e=>{e.preventDefault();scrollTo({top:0,behavior:'smooth'})});
+
+/* Filtri + ricerca */
+const cards=[...document.querySelectorAll('.post-card')];
+const filterBtns=[...document.querySelectorAll('.filter-btn')];
+const searchInput=document.getElementById('blogSearch');
+const noResults=document.getElementById('noResults');
+let activeCategory='all';
+
+function applyFilters(){
+  const term=searchInput.value.trim().toLowerCase();
+  let visible=0;
+  cards.forEach(card=>{
+    const cat=card.dataset.category;
+    const title=card.dataset.title.toLowerCase();
+    const text=card.querySelector('p').textContent.toLowerCase();
+    const matchCat=(activeCategory==='all'||cat===activeCategory);
+    const matchSearch=(!term||title.includes(term)||text.includes(term)||cat.includes(term));
+    const show=matchCat&&matchSearch;
+    card.style.display=show?'flex':'none';
+    if(show)visible++;
+  });
+  noResults.style.display=visible===0?'block':'none';
+}
+
+filterBtns.forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    filterBtns.forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    activeCategory=btn.dataset.category;
+    applyFilters();
+  });
+});
+searchInput.addEventListener('input',applyFilters);
+</script>
+</body>
+</html>
